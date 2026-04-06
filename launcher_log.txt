@@ -1,0 +1,4 @@
+2026-04-05 21:24:31 - Steam found at C:\Program Files (x86)\Steam\steam.exe
+2026-04-05 21:24:31 - Hotkeys disabled: keyboard package not installed
+2026-04-05 21:25:24 - Steam found at C:\Program Files (x86)\Steam\steam.exe
+2026-04-05 21:25:25 - Hotkeys disabled: keyboard package not installed
